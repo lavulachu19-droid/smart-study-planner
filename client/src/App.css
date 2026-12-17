@@ -1,0 +1,145 @@
+
+/* PAGE BACKGROUND */
+html,
+body,
+#root {
+    min-height: 100%;
+    background-color: #f3efff !important;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #f3efff !important;
+    background-image: none !important;
+}
+
+/* HEADER */
+.app-header {
+    background: linear-gradient(135deg, #17143d, #493477, #7654a8);
+    padding: 30px 15px;
+    color: white;
+    border-bottom: 3px solid #d8b4fe;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.app-header h1 {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.header-quote {
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 500;
+    color: #f3e8ff;
+    margin: 10px 0;
+    transition: opacity 0.5s ease;
+}
+
+.header-subtitle {
+    font-size: 13px;
+    color: #ddd6fe;
+    letter-spacing: 1px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+/* NAVBAR */
+.app-navbar {
+    background: rgba(35, 31, 75, 0.97);
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.app-navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.app-navbar a:hover {
+    background: #c4a7f5;
+    color: #21153e;
+    transform: translateY(-2px);
+}
+
+/* GLASS EFFECT CARDS */
+.stats-card,
+.progress-card,
+.sessions-section,
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(35, 20, 65, 0.15);
+}
+
+/* CARD HOVER */
+.stats-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease;
+}
+
+/* REMOVE GREY BACKGROUND */
+.dashboard-container,
+.main-content {
+    background: transparent !important;
+}
+
+/* SMILE EMOJI ANIMATION */
+.click-emoji {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 65px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: smilePop 1s ease forwards;
+}
+
+@keyframes smilePop {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.2);
+    }
+
+    40% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.5);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -80%) scale(1);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .app-header h1 {
+        font-size: 25px;
+    }
+
+    .header-quote {
+        font-size: 15px;
+    }
+
+    .header-subtitle {
+        font-size: 11px;
+    }
+}

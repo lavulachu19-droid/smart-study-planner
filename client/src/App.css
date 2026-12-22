@@ -4,28 +4,30 @@ html,
 body,
 #root {
     min-height: 100%;
-    background-color: #f3efff !important;
+    background: #eef5ff !important;
 }
 
 body {
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    background: #f3efff !important;
+    background: #eef5ff !important;
     background-image: none !important;
+    font-family: 'Segoe UI', sans-serif;
 }
 
 /* HEADER */
 .app-header {
-    background: linear-gradient(135deg, #17143d, #493477, #7654a8);
-    padding: 30px 15px;
+    background: linear-gradient(135deg, #102a43, #176b9c, #38a3d5);
+    padding: 32px 15px;
     color: white;
-    border-bottom: 3px solid #d8b4fe;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    border-bottom: 4px solid #7dd3fc;
+    box-shadow: 0 6px 22px rgba(16, 42, 67, 0.2);
+    text-align: center;
 }
 
 .app-header h1 {
-    font-size: 34px;
+    font-size: 36px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 15px;
@@ -36,62 +38,63 @@ body {
     font-size: 18px;
     font-style: italic;
     font-weight: 500;
-    color: #f3e8ff;
+    color: #e0f2fe;
     margin: 10px 0;
     transition: opacity 0.5s ease;
 }
 
 .header-subtitle {
     font-size: 13px;
-    color: #ddd6fe;
-    letter-spacing: 1px;
+    color: #bae6fd;
+    letter-spacing: 1.5px;
     margin-top: 12px;
     margin-bottom: 0;
 }
 
 /* NAVBAR */
 .app-navbar {
-    background: rgba(35, 31, 75, 0.97);
+    background: #12344d;
     padding: 17px;
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
     gap: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .app-navbar a {
-    color: white;
+    color: #f0f9ff;
     text-decoration: none;
     font-weight: 600;
-    padding: 9px 18px;
+    padding: 10px 20px;
     border-radius: 25px;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .app-navbar a:hover {
-    background: #c4a7f5;
-    color: #21153e;
-    transform: translateY(-2px);
+    background: #7dd3fc;
+    color: #12344d;
+    transform: translateY(-3px);
 }
 
-/* GLASS EFFECT CARDS */
+/* CARDS */
 .stats-card,
 .progress-card,
 .sessions-section,
 .dashboard-card {
-    background: rgba(255, 255, 255, 0.82);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #dbeafe;
     border-radius: 18px;
-    box-shadow: 0 8px 25px rgba(35, 20, 65, 0.15);
+    box-shadow: 0 8px 25px rgba(30, 64, 100, 0.1);
+    transition: all 0.3s ease;
 }
 
 /* CARD HOVER */
 .stats-card:hover,
 .dashboard-card:hover {
-    transform: translateY(-4px);
-    transition: 0.3s ease;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(30, 100, 160, 0.16);
 }
 
 /* REMOVE GREY BACKGROUND */
@@ -100,7 +103,7 @@ body {
     background: transparent !important;
 }
 
-/* SMILE EMOJI ANIMATION */
+/* EMOJI ANIMATION */
 .click-emoji {
     position: fixed;
     top: 40%;
@@ -129,8 +132,12 @@ body {
     }
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE DESIGN */
 @media (max-width: 600px) {
+    .app-header {
+        padding: 25px 12px;
+    }
+
     .app-header h1 {
         font-size: 25px;
     }
@@ -141,5 +148,14 @@ body {
 
     .header-subtitle {
         font-size: 11px;
+    }
+
+    .app-navbar {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .app-navbar a {
+        padding: 8px 13px;
     }
 }
